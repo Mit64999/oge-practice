@@ -15,7 +15,7 @@
       "name": "portable",
       "status": "ok",
       "message": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\dist\\portable\\OGE-Trainer",
-      "seconds": 12.18,
+      "seconds": 6.97,
       "data": {}
     },
     {
@@ -47,19 +47,19 @@
       "name": "smoke",
       "status": "ok",
       "message": "onedir: passed-exit (the app ended by itself, code 0)",
-      "seconds": 13.69,
+      "seconds": 7.67,
       "data": {
         "results": [
           {
             "ok": true,
             "status": "passed-exit",
             "exit_code": 0,
-            "duration": 13.54,
+            "duration": 7.51,
             "missing_modules": [],
             "missing_files": [],
             "dll_errors": [],
             "suggestions": [],
-            "output_tail": "",
+            "output_tail": "[WARN] questions.json не найден: questions.json",
             "message": "exited with code 0",
             "target": "onedir"
           }
@@ -70,7 +70,7 @@
       "name": "installer",
       "status": "ok",
       "message": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\dist\\installer\\OGE-Trainer-4.0.0-setup.exe",
-      "seconds": 23.23,
+      "seconds": 3.67,
       "data": {
         "iss": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\build\\installer\\OGE-Trainer.iss"
       }
@@ -79,7 +79,7 @@
       "name": "diagnose",
       "status": "ok",
       "message": "highest risk score 30/100 (MEDIUM)",
-      "seconds": 0.09,
+      "seconds": 0.1,
       "data": {
         "results": [
           {
@@ -108,7 +108,7 @@
             ],
             "pe": {
               "path": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\dist\\portable\\OGE-Trainer\\OGE-Trainer.exe",
-              "size": 2604254,
+              "size": 2605110,
               "machine": "x64",
               "is_64bit": true,
               "sections": [
@@ -128,7 +128,7 @@
               ],
               "signed": false,
               "signature_size": 0,
-              "overlay_size": 2234078,
+              "overlay_size": 2234934,
               "pyinstaller_archive": true,
               "text_sha256": "67bdc7f5eeccf01180cd5b3621be7d0265efa6a44742496a7a6c6f9076ef4b1f",
               "wx_sections": [],
@@ -143,7 +143,7 @@
               "detail": "MpCmdRun.exe not found (Windows with Microsoft Defender only)",
               "exit_code": null
             },
-            "sha256": "7a76b227cc2eaf3a0b1121e2133128723162f4a27a8b2d16ee021ef741b39aaf",
+            "sha256": "63eb70e9a20a477c057fa039be694695833110cbb2b23935fcfcb0d31c16c21e",
             "notes": [
               "bootloader matches the stock PyInstaller 6.22.3 Windows bootloader"
             ],
@@ -159,7 +159,7 @@
               "modules": 185,
               "binaries": 64,
               "datas": 1,
-              "total_size": 30054866,
+              "total_size": 30055722,
               "largest": [
                 "python315.dll 7.5 MB",
                 "libcrypto-3.dll 5.7 MB",
@@ -187,7 +187,7 @@
             ],
             "pe": {
               "path": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\dist\\installer\\OGE-Trainer-4.0.0-setup.exe",
-              "size": 13062688,
+              "size": 13063910,
               "machine": "x86",
               "is_64bit": false,
               "sections": [
@@ -213,7 +213,7 @@
               ],
               "signed": false,
               "signature_size": 0,
-              "overlay_size": 12172320,
+              "overlay_size": 12173542,
               "pyinstaller_archive": false,
               "text_sha256": "3e171b2d140a4fc6052f7f9386410c32f780f8b91a670ac637d08045fdace710",
               "wx_sections": [],
@@ -228,7 +228,7 @@
               "detail": "MpCmdRun.exe not found (Windows with Microsoft Defender only)",
               "exit_code": null
             },
-            "sha256": "81fcbaff6f1fd2b558010a3d607f7bd42ade55b429589f925457cc5b366bcbbb",
+            "sha256": "c15f6780b70d5a8a0f2afa70ce70eac55dad083342820e69a7409877f47038ab",
             "notes": [],
             "bundle": null
           }
@@ -239,7 +239,7 @@
       "name": "release",
       "status": "ok",
       "message": "C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\dist\\release",
-      "seconds": 0.57,
+      "seconds": 0.67,
       "data": {
         "files": [
           "OGE-Trainer-4.0.0-portable-win64.zip",
@@ -270,6 +270,6 @@
     "pyi_doctor": "2.3.2",
     "executable_bits": "64"
   },
-  "created": "2026-12-15T12:14:44Z",
+  "created": "2026-12-15T15:13:54Z",
   "ok": true
 }

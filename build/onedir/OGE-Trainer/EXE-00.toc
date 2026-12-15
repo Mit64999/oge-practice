@@ -73,7 +73,7 @@
  [],
  False,
  False,
- 1797336891,
+ 1797347641,
  [('runw.exe',
    'C:\\Users\\Apostol\\PycharmProjects\\oge_practice\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
    'EXECUTABLE')],

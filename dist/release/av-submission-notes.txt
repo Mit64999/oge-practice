@@ -6,10 +6,10 @@ Description: Тренажёр ОГЭ — NEON EDITION
 Packaging: PyInstaller 6.22.3 on Python 3.15.0 (Windows 10 (AMD64))
 
 Files:
-- OGE-Trainer-4.0.0-portable-win64.zip (14,515,876 bytes)
-  SHA256: 1fb6618b8fc0a87ec1b8dc8f760e9fdbdf069786e55a1bd8d3f19babf739a018
-- OGE-Trainer-4.0.0-setup.exe (13,062,688 bytes)
-  SHA256: 81fcbaff6f1fd2b558010a3d607f7bd42ade55b429589f925457cc5b366bcbbb
+- OGE-Trainer-4.0.0-portable-win64.zip (14,516,691 bytes)
+  SHA256: a892410098394f516e32760f65552cd6a73b0c4197b2248b0cfbe969627e540b
+- OGE-Trainer-4.0.0-setup.exe (13,063,910 bytes)
+  SHA256: c15f6780b70d5a8a0f2afa70ce70eac55dad083342820e69a7409877f47038ab
 
 The files are a Python application packaged with PyInstaller. Detections on such files are
 often attributed to the shared PyInstaller bootloader rather than to the application code.

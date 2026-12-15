@@ -1,6 +1,6 @@
 # Build report: OGE-Trainer 4.0.0
 
-- Created: 2026-12-15T12:14:44Z
+- Created: 2026-12-15T15:13:54Z
 - Result: all steps completed
 - Environment: Windows 10 (AMD64), Python 3.15.0, PyInstaller 6.22.3, pyi-doctor 2.3.2
 
@@ -8,14 +8,14 @@
 
 | Step | Status | Time | Detail |
 |---|---|---|---|
-| portable | OK | 12.2s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\portable\OGE-Trainer |
+| portable | OK | 7.0s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\portable\OGE-Trainer |
 | onefile | SKIP | 0.0s | onefile disabled |
 | licenses | OK | 0.0s | 0 packages (toc mode) |
 | sbom | OK | 0.0s | CycloneDX 1.5, 0 components |
-| smoke | OK | 13.7s | onedir: passed-exit (the app ended by itself, code 0) |
-| installer | OK | 23.2s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\installer\OGE-Trainer-4.0.0-setup.exe |
+| smoke | OK | 7.7s | onedir: passed-exit (the app ended by itself, code 0) |
+| installer | OK | 3.7s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\installer\OGE-Trainer-4.0.0-setup.exe |
 | diagnose | OK | 0.1s | highest risk score 30/100 (MEDIUM) |
-| release | OK | 0.6s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\release |
+| release | OK | 0.7s | C:\Users\Apostol\PycharmProjects\oge_practice\dist\release |
 
 ## Antivirus false-positive risk factors
 
@@ -23,7 +23,7 @@ Score is a sum of common risk factors for comparing builds; it does not predict 
 
 ### OGE-Trainer.exe: 30/100 (MEDIUM)
 
-- SHA256: `7a76b227cc2eaf3a0b1121e2133128723162f4a27a8b2d16ee021ef741b39aaf`
+- SHA256: `63eb70e9a20a477c057fa039be694695833110cbb2b23935fcfcb0d31c16c21e`
 - Microsoft Defender scan: unavailable MpCmdRun.exe not found (Windows with Microsoft Defender only)
 - [15] no Authenticode signature: Sign the executable and installer with a code-signing certificate (signtool).
 - [10] prebuilt PyInstaller bootloader from the wheel: Rebuild the PyInstaller bootloader from source so the stub differs from the widely shared prebuilt one.
@@ -33,7 +33,7 @@ Score is a sum of common risk factors for comparing builds; it does not predict 
 
 ### OGE-Trainer-4.0.0-setup.exe: 15/100 (LOW)
 
-- SHA256: `81fcbaff6f1fd2b558010a3d607f7bd42ade55b429589f925457cc5b366bcbbb`
+- SHA256: `c15f6780b70d5a8a0f2afa70ce70eac55dad083342820e69a7409877f47038ab`
 - Microsoft Defender scan: unavailable MpCmdRun.exe not found (Windows with Microsoft Defender only)
 - [15] no Authenticode signature: Sign the executable and installer with a code-signing certificate (signtool).
 
