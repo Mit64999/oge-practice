@@ -1,0 +1,7 @@
+C:\Users\Apostol\PycharmProjects\oge_practice\.venv\Scripts\python.exe -m PyInstaller C:\Users\Apostol\PycharmProjects\oge_practice\main.py --noconfirm --clean --log-level WARN --name OGE-Trainer --distpath C:\Users\Apostol\PycharmProjects\oge_practice\dist\portable --workpath C:\Users\Apostol\PycharmProjects\oge_practice\build\onedir --specpath C:\Users\Apostol\PycharmProjects\oge_practice\build\onedir --onedir --windowed --noupx --version-file C:\Users\Apostol\PycharmProjects\oge_practice\build\onedir\version_info.txt --runtime-hook C:\Users\Apostol\PycharmProjects\oge_practice\build\onedir\pyi_doctor_rth_freeze_support.py
+
+129 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+129 INFO: Python: 3.15.0
+155 INFO: Platform: Windows-10-10.0.19045-SP0
+155 INFO: Python environment: C:\Users\Apostol\PycharmProjects\oge_practice\.venv
+156 INFO: wrote C:\Users\Apostol\PycharmProjects\oge_practice\build\onedir\OGE-Trainer.spec

@@ -1,0 +1,4 @@
+1fb6618b8fc0a87ec1b8dc8f760e9fdbdf069786e55a1bd8d3f19babf739a018  OGE-Trainer-4.0.0-portable-win64.zip
+81fcbaff6f1fd2b558010a3d607f7bd42ade55b429589f925457cc5b366bcbbb  OGE-Trainer-4.0.0-setup.exe
+2cbf4cb6d04b128903754999b6982c091148a5fb8a58f820da4d9deb2cb97521  THIRD_PARTY_LICENSES.txt
+d33806c6c26fda09b65009ffb8ffe75f04110a24a9d5a3e56a427635a274a852  OGE-Trainer-4.0.0.cdx.json

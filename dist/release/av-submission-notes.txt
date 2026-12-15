@@ -1,0 +1,19 @@
+False-positive report notes
+
+Software: OGE-Trainer 4.0.0
+Publisher: Фогель Михаил Андреевич, Ларионов Тимофей Петрович
+Description: Тренажёр ОГЭ — NEON EDITION
+Packaging: PyInstaller 6.22.3 on Python 3.15.0 (Windows 10 (AMD64))
+
+Files:
+- OGE-Trainer-4.0.0-portable-win64.zip (14,515,876 bytes)
+  SHA256: 1fb6618b8fc0a87ec1b8dc8f760e9fdbdf069786e55a1bd8d3f19babf739a018
+- OGE-Trainer-4.0.0-setup.exe (13,062,688 bytes)
+  SHA256: 81fcbaff6f1fd2b558010a3d607f7bd42ade55b429589f925457cc5b366bcbbb
+
+The files are a Python application packaged with PyInstaller. Detections on such files are
+often attributed to the shared PyInstaller bootloader rather than to the application code.
+Please re-analyse the files listed above.
+
+Microsoft submission page: https://www.microsoft.com/en-us/wdsi/filesubmission
+Other vendors have their own submission pages; attach the same file list and hashes.

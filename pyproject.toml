@@ -1,0 +1,8 @@
+[tool.pyi-doctor]
+entry = "main.py"
+name = "OGE-Trainer"
+version = "4.0.0"
+publisher = "Фогель Михаил Андреевич, Ларионов Тимофей Петрович"
+description = "Тренажёр ОГЭ — NEON EDITION"
+console = false
+onefile = false
