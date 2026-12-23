@@ -10,11 +10,9 @@ from ui.quiz_page import build_quiz_screen
 
 class OGEApp:
     def __init__(self):
-        self.root = tk.Tk()
-        self.root.title("Тренажёр ОГЭ — NEON EDITION")
-        self.root.geometry("920x700")
-        self.root.minsize(820, 600)
-        self.root.configure(bg=theme.BG)
+        self.root = tk.Tk()  # главное окно
+        self.root.geometry("920x700")  # размер
+        self.root.configure(bg=theme.BG)  # тёмный фон
 
         self.engine = QuizEngine("questions.json", "stats.json")
         self.engine.history = load_stats("stats.json")
@@ -22,14 +20,13 @@ class OGEApp:
         self.engine.shuffle = self.settings.get("shuffle", True)
         self.timer_minutes = self.settings.get("timer_minutes", 180)
 
-        self.answer_entry = None
-        self.shuffle_var = None
-        self.timer_label = None
-        self.timer_id = None
-        self.time_left = 0
+        self.answer_entry = None  # поле ввода (создаётся в quiz_page)
+        self.shuffle_var = None  # BooleanVar для чекбокса
+        self.timer_label = None  # метка таймера
+        self.timer_id = None  # id after() для отмены
+        self.time_left = 0  # секунд осталось
 
         self.root.bind("<Escape>", lambda e: self.stop_timer_and_home())
-
         self.build_home_screen()
 
     # ---------- ТАЙМЕР ----------
@@ -83,7 +80,7 @@ class OGEApp:
             w.destroy()
 
         # Неоновая "вывеска"
-        tk.Label(self.root, text="⚡ ТРЕНАЖЁР ОГЭ ⚡", font=("Segoe UI", 30, "bold"),
+        tk.Label(self.root, text=" ТРЕНАЖЁР ОГЭ ", font=("Segoe UI", 30, "bold"),
                  bg=theme.BG, fg=theme.PRIMARY).pack(pady=(45, 5))
         tk.Label(self.root, text="N E O N   E D I T I O N", font=("Consolas", 11),
                  bg=theme.BG, fg=theme.ACCENT).pack(pady=(0, 5))
